@@ -1,0 +1,58 @@
+@media screen and (max-width:576px){
+    .hero-sec {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    text-align: center;
+}
+.herosec-left h1 {
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.herosec-left h3 {
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+.herosec-left p {
+    color: black;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    margin-right: 20px;
+}
+.hero-btn-one {
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #7bb338;
+    padding: 10px;
+}
+
+.hero-btn-two {
+    margin-left: 10px;
+    border: 2px solid #7bb338;
+    background-color: #fff;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.hero-bg {
+    position: absolute;
+    height: 400px;
+    width: 400px;
+    background-color: #7bb338;
+    border-radius: 50%;
+    top:350px;
+    right: 50px;
+    filter: blur(110px);
+    z-index: -2;
+}
+.experiencecard{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3 ,1fr);
+}
+}

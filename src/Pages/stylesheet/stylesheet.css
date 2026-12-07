@@ -1,0 +1,82 @@
+.hero-sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.herosec-left h1 {
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.herosec-left h3 {
+    color: black;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.herosec-left p {
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: justify;
+    margin-right: 20px;
+}
+
+.hero-img img {
+    object-fit: cover;
+}
+
+.hero-btn-one {
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #7bb338;
+    padding: 15px;
+}
+
+.hero-btn-two {
+    margin-left: 10px;
+    border: 2px solid #7bb338;
+    background-color: #fff;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.hero-bg {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    background-color: #7bb338;
+    border-radius: 50%;
+    right: 30px;
+    filter: blur(120px);
+    z-index: -2;
+}
+
+.about-sec h1 {
+    text-align: center;
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+}
+.about-sec p{
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+.experiencecard{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(6 ,1fr);
+}
+/* .experiencecard{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 10px;
+} */
