@@ -1,0 +1,20 @@
+.console-card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.console-card h2{
+    margin-left: 10px;
+}
+.console-card p{
+    margin: 10px;
+    text-align: start;
+}
+.console-card p{
+    flex-grow: 1;
+
+}
+.text-icon{
+    margin: 0px 10px;
+    vertical-align: middle;
+}

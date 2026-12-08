@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Advantage Plumbing",
+    "clicksPrevious": "447",
+    "clicksCurrent" : "1.69K",
+    "previous": "9.33K",
+    "current": "97.8K",
+    "period": "Impressions 9.33K → 97.8K. Last 3 months vs previous 3."
+  },
+  {
+    "id": 2,
+    "title": "Frog Pond Home Services",
+    "clicksPrevious": "16",
+    "clicksCurrent" : "1.59K",
+    "previous": "9.33K",
+    "current": "97.8K",
+    "period": "Impressions 486 → 11.8K. Last 6 months vs previous 6."
+  },
+  {
+    "id": 3,
+    "title": "Northstar Restoration Service",
+    "clicksPrevious": "925",
+    "clicksCurrent" : "4.09K",
+    "previous": "9.33K",
+    "current": "97.8K",
+    "period": "Impressions 236K → 726K. Jan-Oct 2026 vs Jul-Dec 2025."
+  }
+]

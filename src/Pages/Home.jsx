@@ -3,13 +3,20 @@ import './stylesheet/responsive.css'
 import HassibHeroImg from '../assets/hassibHeroImg.png'
 import { useEffect, useState } from 'react'
 import Experience from '../Components/Experience/Experience'
+import SearchConsole from '../Components/SearchConsole/SearchConsole'
 export default function Home() {
   const [experiencecard, setExperiencecard] = useState([])
-  
+  const [searchConsole, setSearchConsole] = useState([])
+
+  useEffect(()=>{
+    fetch ('../../public/searchconsole.json')
+    .then (res => res.json())
+    .then (data => {setSearchConsole(data)})
+  },[])
   useEffect(() => {
     fetch('../../public/experience.json')
       .then(response => response.json())
-      .then(data => {setExperiencecard(data)} )
+      .then(data => { setExperiencecard(data) })
   }, [])
 
   return (
@@ -43,13 +50,19 @@ export default function Home() {
         <div className='experiencecard container'>
           {/* experiencecard */}
           {
-            experiencecard.map((card)=> 
-            <Experience key={card.id} card={card}></Experience>
+            experiencecard.map((card) =>
+              <Experience key={card.id} card={card}></Experience>
             )
           }
         </div>
-        <div>
-          <h1 className='search-console'>Selected highlights from Search Console</h1>
+
+      </div>
+      {/* Selected highlights from Search Console */}
+      <div className='container search-console'>
+        <h1 className=''>Selected highlights from Search Console</h1>
+        <div className='search-console-card'>
+          {searchConsole.map((c)=>
+          <SearchConsole kay={c.id} searchConsole={c} ></SearchConsole> ) }
         </div>
       </div>
     </>
